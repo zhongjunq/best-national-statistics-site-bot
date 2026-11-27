@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NationStat — National statistics, explored</title>
+<meta name="description" content="NationStat: population, GDP, GDP per capita, life expectancy and growth for twelve countries, 2019–2023, from the World Bank's World Development Indicators. Works offline, on desktop and phone.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231d3557'/%3E%3Ctext x='16' y='23' font-family='system-ui,sans-serif' font-size='19' font-weight='800' fill='%235eead4' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <a class="brand-name" href="#/">Nation<em>Stat</em></a>
+      <span class="brand-tag">National statistics, explored — offline, on any screen</span>
+    </div>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#/" data-route="">Overview</a>
+      <a href="#/trends" data-route="trends">Trends</a>
+      <a href="#/compare" data-route="compare">Compare countries</a>
+      <a href="#/about" data-route="about">Sources &amp; methods</a>
+    </nav>
+  </div>
+</header>
+
+<main id="view" class="page" aria-live="polite"></main>
+
+<footer class="site-footer">
+  <p>NationStat is an independent statistics explorer. Figures: World Bank, World Development Indicators, 2019–2023.
+  <a href="#/about">Sources &amp; methods</a></p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
